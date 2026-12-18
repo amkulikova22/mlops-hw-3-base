@@ -173,8 +173,30 @@ async def get_ticket(
 
     raise HTTPException(404, "Ticket not found")
 
+@app.get("/v1/tickets")
+async def list_tickets(
+    identity=Depends(get_current_identity),
+):
 
-@app.post("/v1/tickets")
+    visible_tickets = []
+
+    for ticket in state["tickets"]:
+        if ticket["tenant_id"] != identity["tenant_id"]:
+            continue
+
+        if (
+            identity["role"] != "operator"
+            and ticket["user_id"] != identity["user_id"]
+        ):
+            continue
+
+        visible_tickets.append(ticket)
+
+    return {
+        "tickets": visible_tickets,
+        "count": len(visible_tickets),
+    }
+
 async def create_ticket(
     body: TicketCreate,
     idempotency_key: str = Header(
