@@ -92,8 +92,6 @@ async def execute_tool(name, arguments, token, identity):
         "get_ticket": {"ticket_id"},
         "list_tickets": set(),
     }
-    if name == "list_tickets":
-        return await domain_get("/v1/tickets", token)
 
     if name not in allowed_arguments:
         return {"error": "Unknown tool"}
@@ -120,6 +118,9 @@ async def execute_tool(name, arguments, token, identity):
 
         if name == "get_account":
             return await domain_get("/v1/account", token)
+
+        if name == "list_tickets":
+            return await domain_get("/v1/tickets", token)
 
         if name == "get_service_status":
             service_id = arguments["service_id"]
