@@ -1,0 +1,21 @@
+python tools/validate_data.py
+OK: 27 documents; 22 current; 4 identities; 48 scenarios.
+Fixture consistency only; application correctness and LLM quality are not evaluated.
+python -m compileall -q app domain_api scripts
+python -c "import app.db.models; from app.db.base import Base; print('Tables:', sorted(Base.metadata.tables))"
+Tables: ['agent_requests', 'conversations', 'memory_facts', 'messages', 'users']
+python -m pytest -v tests/
+============================= test session starts ==============================
+platform darwin -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /Users/anastasia/mlops-hw-3-base/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/anastasia/mlops-hw-3-base
+plugins: anyio-4.16.0
+collecting ... collected 5 items
+
+tests/test_domain_api.py::test_account_returns_authenticated_tenant PASSED [ 20%]
+tests/test_domain_api.py::test_user_cannot_access_another_tenant_ticket PASSED [ 40%]
+tests/test_domain_api.py::test_direct_ticket_creation_is_disabled PASSED [ 60%]
+tests/test_domain_api.py::test_ticket_requires_confirmation_and_is_idempotent PASSED [ 80%]
+tests/test_domain_api.py::test_list_tickets_respects_tenant_isolation PASSED [100%]
+
+============================== 5 passed in 0.17s ===============================

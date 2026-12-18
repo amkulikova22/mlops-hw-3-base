@@ -128,6 +128,15 @@ python -m scripts.check_memory
 python -m scripts.check_ticket_confirmation
 ```
 
+Получить список обращений текущего пользователя через Domain API:
+
+```bash
+ALICE_TOKEN=$(grep '^DOMAIN_TOKEN_ALICE=' .env | cut -d= -f2-)
+
+curl -fsS \
+  -H "Authorization: Bearer ${ALICE_TOKEN}" \
+  http://127.0.0.1:8001/v1/tickets
+
 Потоковый запрос:
 
 ```bash
@@ -144,7 +153,7 @@ curl -N -X POST http://127.0.0.1:8000/chat/stream \
 - `make up` — запустить PostgreSQL и Qdrant
 - `make health` — проверить инфраструктуру и HTTP-сервисы
 - `make seed` — проверить данные и переиндексировать документы
-- `make test` — выполнить базовые локальные проверки без LLM
+- `make test` — проверка исходных данных, компиляции Python-модулей и запуск автоматических pytest-тестов
 - `make eval CONFIG=baseline` — выполнить один демонстрационный прогон модели
 - `make load CONFIG=baseline CONCURRENCY=4` — нагрузочный тест пока не реализован
 - `make down` — остановить Docker-сервисы с сохранением данных
@@ -154,13 +163,27 @@ FastAPI и Domain API запускаются отдельно в термина�
 
 ## 8. Результаты проверок
 
-В `reports/results/` сохраняются результаты проверок:
+Результаты локальных проверок сохраняются в `reports/results/`.
 
-- RAG
-- AI-агент
-- Память
-- Подтверждение обращения
-- SSE
+| Файл | Содержание |
+|---|---|
+| `rag.txt` | Проверка поиска по базе знаний |
+| `agent.txt` | Проверка AI-агента и вызова инструментов |
+| `agent_smoke_baseline.txt` | Демонстрационный прогон baseline |
+| `memory.txt` | Проверка сохранения, поиска, обновления и удаления памяти |
+| `ticket_confirmation.txt` | Проверка подтверждения обращения и идемпотентности |
+| `sse_demo.txt` | Демонстрация потоковых ответов |
+| `test_suite.txt` | Результат автоматических pytest-тестов |
+
+Последний запуск автоматического тестирования:
+`5 passed`.
+
+Дополнительные проверки:
+
+- PostgreSQL — подключение успешно.
+- Qdrant — health check успешно.
+- FastAPI и Domain API — HTTP 200.
+- Индексация базы знаний — 27 документов.
 
 ## 9. Известные ограничения
 

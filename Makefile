@@ -24,6 +24,7 @@ test:
 	$(PYTHON) tools/validate_data.py
 	$(PYTHON) -m compileall -q app domain_api scripts
 	$(PYTHON) -c "import app.db.models; from app.db.base import Base; print('Tables:', sorted(Base.metadata.tables))"
+	$(PYTHON) -m pytest -v tests/
 
 eval:
 	mkdir -p reports/results
