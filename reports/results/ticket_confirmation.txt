@@ -1,0 +1,18 @@
+
+1. PREPARING TICKET
+Proposal ID: b36f8d03-0b87-4b85-b042-7ee3c3bfefb2
+Status: pending
+Ticket created: NO
+
+2. TESTING WRONG CONFIRMATION
+Wrong confirmation HTTP: 409
+
+3. CONFIRMING CORRECT PROPOSAL
+Created: T203
+Replayed: False
+
+4. REPEATING CONFIRMATION
+Ticket: T203
+Replayed: True
+
+SUCCESS: confirmation and idempotency verified

@@ -1,0 +1,20 @@
+
+1. SAVING MEMORY
+{'id': '33136e6d-2ed0-4976-9a0b-0277d6492fda', 'content': 'Наша команда предпочитает инструкции для Linux', 'version': 1, 'indexed': True}
+
+2. SEARCHING MEMORY IN A NEW DIALOG
+{'id': '0f86b686-bcc3-4fba-9a71-6354b7a3e51c', 'content': 'Наша команда предпочитает инструкции для Linux', 'version': 1, 'score': 0.66042584}
+{'id': '33136e6d-2ed0-4976-9a0b-0277d6492fda', 'content': 'Наша команда предпочитает инструкции для Linux', 'version': 1, 'score': 0.66037214}
+
+3. UPDATING MEMORY
+{'id': '33136e6d-2ed0-4976-9a0b-0277d6492fda', 'content': 'Наша команда теперь предпочитает инструкции для macOS', 'version': 2, 'indexed': True}
+
+4. CHECKING UPDATED MEMORY
+{'id': '0f86b686-bcc3-4fba-9a71-6354b7a3e51c', 'content': 'Наша команда предпочитает инструкции для Linux', 'version': 1, 'score': 0.5938629}
+{'id': '33136e6d-2ed0-4976-9a0b-0277d6492fda', 'content': 'Наша команда теперь предпочитает инструкции для macOS', 'version': 2, 'score': 0.5125791}
+
+5. DELETING MEMORY
+Deleted: True
+
+6. CHECKING DELETED MEMORY
+Remaining facts: [{'id': '0f86b686-bcc3-4fba-9a71-6354b7a3e51c', 'content': 'Наша команда предпочитает инструкции для Linux', 'version': 1, 'score': 0.6168288}]

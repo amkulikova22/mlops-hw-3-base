@@ -1,0 +1,327 @@
+event: status
+data: {"request_id": "01384c3c-040a-42f4-8d8e-a8576128953f", "status": "started"}
+
+event: status
+data: {"status": "thinking", "step": 1}
+
+event: token
+data: {"text": "П"}
+
+event: token
+data: {"text": "роверю данные вашего аккаунта и документа"}
+
+event: token
+data: {"text": "цию по лимитам загрузки."}
+
+event: status
+data: {"status": "tool_running", "tool": "get_account"}
+
+event: status
+data: {"status": "tool_running", "tool": "search_knowledge"}
+
+event: status
+data: {"status": "thinking", "step": 2}
+
+event: token
+data: {"text": "##"}
+
+event: token
+data: {"text": " Тариф и"}
+
+event: token
+data: {"text": " лимиты"}
+
+event: token
+data: {"text": " организации"}
+
+event: token
+data: {"text": " Aurora\n\n**Т"}
+
+event: token
+data: {"text": "екущий тариф:**"}
+
+event: token
+data: {"text": " Team (реги"}
+
+event: token
+data: {"text": "он eu"}
+
+event: token
+data: {"text": ") — по данным"}
+
+event: token
+data: {"text": " ва"}
+
+event: token
+data: {"text": "шей учётной записи.\n\n**"}
+
+event: token
+data: {"text": "Лимит разме"}
+
+event: token
+data: {"text": "ра одного файла:**"}
+
+event: token
+data: {"text": " 1024 Ми"}
+
+event: token
+data: {"text": "Б (1 Ги"}
+
+event: token
+data: {"text": "Б) — гра"}
+
+event: token
+data: {"text": "ница включа"}
+
+event: token
+data: {"text": "ется, то есть фай"}
+
+event: token
+data: {"text": "л ровно 102"}
+
+event: token
+data: {"text": "4 МиБ допусти"}
+
+event: token
+data: {"text": "м. Исто"}
+
+event: token
+data: {"text": "чник: `upload"}
+
+event: token
+data: {"text": "_limits`, вер"}
+
+event: token
+data: {"text": "сия 2.\n\n**К"}
+
+event: token
+data: {"text": "вота"}
+
+event: token
+data: {"text": " хранилища:** для"}
+
+event: token
+data: {"text": " та"}
+
+event: token
+data: {"text": "рифа Team — 500 Ги"}
+
+event: token
+data: {"text": "Б. Исто"}
+
+event: token
+data: {"text": "чник: `storage_qu"}
+
+event: token
+data: {"text": "ota`, версия 1"}
+
+event: token
+data: {"text": ".\n\n**Т"}
+
+event: token
+data: {"text": "екущее использование"}
+
+event: token
+data: {"text": ":**"}
+
+event: token
+data: {"text": " 480"}
+
+event: token
+data: {"text": " Ги"}
+
+event: token
+data: {"text": "Б из 500 ГиБ"}
+
+event: token
+data: {"text": ", то"}
+
+event: token
+data: {"text": " есть свободно **20 Ги"}
+
+event: token
+data: {"text": "Б**.\n\n###"}
+
+event: token
+data: {"text": " Что"}
+
+event: token
+data: {"text": " важно"}
+
+event: token
+data: {"text": " учесть\n- Размер отде"}
+
+event: token
+data: {"text": "льного файла и суммар"}
+
+event: token
+data: {"text": "ная квота проверя"}
+
+event: token
+data: {"text": "ются **не"}
+
+event: token
+data: {"text": "зависимо**:"}
+
+event: token
+data: {"text": " файл в"}
+
+event: token
+data: {"text": " пределах 102"}
+
+event: token
+data: {"text": "4 МиБ всё"}
+
+event: token
+data: {"text": " равно не загрузи"}
+
+event: token
+data: {"text": "тся, если не"}
+
+event: token
+data: {"text": " хватает места"}
+
+event: token
+data: {"text": " в к"}
+
+event: token
+data: {"text": "воте.\n- С"}
+
+event: token
+data: {"text": "вободных"}
+
+event: token
+data: {"text": " 20 ГиБ х"}
+
+event: token
+data: {"text": "ватит примерно"}
+
+event: token
+data: {"text": " на 20 файлов максима"}
+
+event: token
+data: {"text": "льного размера ("}
+
+event: token
+data: {"text": "1024 МиБ каждый"}
+
+event: token
+data: {"text": ").\n- Если к"}
+
+event: token
+data: {"text": "вота будет"}
+
+event: token
+data: {"text": " исчерпана, ранее"}
+
+event: token
+data: {"text": " сохранённые файлы оста"}
+
+event: token
+data: {"text": "нутся доступны"}
+
+event: token
+data: {"text": " для чтения, но новые"}
+
+event: token
+data: {"text": " загрузки заб"}
+
+event: token
+data: {"text": "локируются.\n- Файл"}
+
+event: token
+data: {"text": " сверх лимита нельзя"}
+
+event: token
+data: {"text": " «"}
+
+event: token
+data: {"text": "д"}
+
+event: token
+data: {"text": "ожа"}
+
+event: token
+data: {"text": "ть» повторными попытками —"}
+
+event: token
+data: {"text": " нужно уменьшить размер"}
+
+event: token
+data: {"text": " или пере"}
+
+event: token
+data: {"text": "йти на другой"}
+
+event: token
+data: {"text": " тариф ("}
+
+event: token
+data: {"text": "Business:"}
+
+event: token
+data: {"text": " 102"}
+
+event: token
+data: {"text": "40 МиБ на файл и"}
+
+event: token
+data: {"text": " 5000 ГиБ к"}
+
+event: token
+data: {"text": "воты)."}
+
+event: token
+data: {"text": "\n- Повышение"}
+
+event: token
+data: {"text": " тарифа выполня"}
+
+event: token
+data: {"text": "ет администратор организации"}
+
+event: token
+data: {"text": " в личном кабинете;"}
+
+event: token
+data: {"text": " я как"}
+
+event: token
+data: {"text": " аг"}
+
+event: token
+data: {"text": "ент поддержки та"}
+
+event: token
+data: {"text": "риф не меняю.\n\nХ"}
+
+event: token
+data: {"text": "отите, чтобы"}
+
+event: token
+data: {"text": " я пом"}
+
+event: token
+data: {"text": "ог раз"}
+
+event: token
+data: {"text": "обраться,"}
+
+event: token
+data: {"text": " как ос"}
+
+event: token
+data: {"text": "вободить место или подготов"}
+
+event: token
+data: {"text": "ить обра"}
+
+event: token
+data: {"text": "щение администра"}
+
+event: token
+data: {"text": "тору?"}
+
+event: done
+data: {"status": "completed", "trace": [{"tool": "get_account", "success": true}, {"tool": "search_knowledge", "success": true}], "memory_count": 1}
+
